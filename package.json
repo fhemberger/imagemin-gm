@@ -20,7 +20,7 @@
     "index.js"
   ],
   "dependencies": {
-    "gm": "1.25.0"
+    "gm": "1.25.1"
   },
   "devDependencies": {
     "eslint-config-standard": "17.0.0",
